@@ -6,11 +6,12 @@ I started out measuring reaction times in psychology experiments. Today I’m in
 
 Along the way, I spent a decade in consumer research across Kadence, Populix and vivo in Indonesia. I’ve studied how people choose a phone. Now I build Android prototypes to explore what happens after they unlock it.
 
-## Experiments I’ve built
+## [Experimental psychology lab](https://github.com/ignativsryan/experimental-psychology-lab)
 
-- **Implicit Association Test** · I programmed a disability stigma study in 2015, recording response times in milliseconds.
-- **Stroop** · I built a colour–word task in PsychoPy. Try naming the ink colour when the word spells a different colour.
-- **Cyberball** · I used PsychoPy to build a virtual ball-tossing experiment about social exclusion.
+- **Disability stigma · 2015** · I adapted Millisecond’s Single Category Implicit Association Test in Inquisit for two Indonesian tasks. One used images for physical disability, the other used words for mental illness.
+- **Affective ratings · 2015** · I adapted a PsychoPy task in which participants rated their responses to pictures.
+- **Letter Task · 2019** · I worked on a PsychoPy letter task. The surviving practice file presents Indonesian words and records keypresses.
+- **Cyberball · 2020** · I worked on a virtual ball-tossing study of social exclusion. The archive documents the inclusion and exclusion schedules.
 
 ## Carbon · Android messaging
 
